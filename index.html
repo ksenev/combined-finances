@@ -879,16 +879,16 @@ document.querySelectorAll('.shell-tab').forEach(function(tab){
       "Dec 2026": {
         Salary: 24344, "IP1 (net)": 2560, "Other income": 150,
         "Mortgage repayments": 4540, Rent: 6211, Insurance: 382, Utilities: 283, Subscriptions: 80, "Gym/fitness": 354,
-        Groceries: 1273, Fuel: 359, Health: 155, Vehicle: 310, Work: 628, "Parking/tolls/transport": 101,
+        Groceries: 1273, Fuel: 359, Health: 155, Vehicle: 310, Work: 440, Business: 188, "Parking/tolls/transport": 101,
         "Eating out": 714, Coffee: 95, Alcohol: 52, Shopping: 1046, Entertainment: 13,
         Holidays: 2410, "Gifts/donations": 0, "Beauty/hair/laser": 198, Investing: 1500,
-        Notes: "3-PAY MONTH (both jobs landed 3x, as in July) + HOUSE MOVE. Salary includes $2,874 SmartSalary + 623310*RP packaging credits (x3). Rent $6,211 = old place $2,880 (4x $720) + $206 final 2 days, new place $1,400 (2 weeks), and $1,725 of one-off moving costs: Best Bond Cleaning $795, Supercheapinterstate $150, $780 PayID transfer on 25 Dec (assumed removalist). Excluded: $2,800 RTA bond (refundable deposit, not spending) and card repayments (internal). Holidays $2,410 = Cairns trip: Crystalbrook Riley $1,239, East Coast Car Rentals $380, Mission Beach activity $358, Jetstar $233, Virgin $200. Work = ANZCA $440 + Apple $149 and Google Play $39 (assumed app developer fees). Groceries includes Costco $532. Shopping = IKEA $517, Amazon $183, Kmart $116, Bujairami $100, Officeworks $74, Pillow Talk $57. Vehicle = Brisbane Auto Assi $310. Gym = Fitness Passport $142 + AF Paddington 2x $106 (assumed Anytime Fitness). Fuel now includes Pearl Energy $278 (a petrol station; earlier months had it in Utilities). Insurance = Medibank $213 + Budget Direct $124 (was $117) + Allianz $46. Other income = $150 vacuum sale. Investing = Pearler $1,500 ($600 + $900); no BTC DCA."
+        Notes: "3-PAY MONTH (both jobs landed 3x, as in July) + HOUSE MOVE. Salary includes $2,874 SmartSalary + 623310*RP packaging credits (x3). Rent $6,211 = old place $2,880 (4x $720) + $206 final 2 days, new place $1,400 (2 weeks), and $1,725 of one-off moving costs: Best Bond Cleaning $795, Supercheapinterstate $150, $780 PayID transfer on 25 Dec (assumed removalist). Excluded: $2,800 RTA bond (refundable deposit, not spending) and card repayments (internal). Holidays $2,410 = Cairns trip: Crystalbrook Riley $1,239, East Coast Car Rentals $380, Mission Beach activity $358, Jetstar $233, Virgin $200. Work = ANZCA $440. Business = app developer fees: Apple $149 + Google Play $39. Groceries includes Costco $532. Shopping = IKEA $517, Amazon $183, Kmart $116, Bujairami $100, Officeworks $74, Pillow Talk $57. Vehicle = Brisbane Auto Assi $310. Gym = Fitness Passport $142 + AF Paddington 2x $106 (Anytime Fitness). Fuel now includes Pearl Energy $278 (a petrol station; earlier months had it in Utilities). Insurance = Medibank $213 + Budget Direct $124 (was $117) + Allianz $46. Other income = $150 vacuum sale. Investing = Pearler $1,500 ($600 + $900); no BTC DCA."
       }
     };
 
     const INCOME    = ["Salary", "IP1 (net)", "Other income"];
     const FIXED     = ["Mortgage repayments", "Rent", "Insurance", "Utilities", "Subscriptions", "Gym/fitness"];
-    const VARIABLE  = ["Groceries", "Fuel", "Health", "Vehicle", "Work", "Parking/tolls/transport"];
+    const VARIABLE  = ["Groceries", "Fuel", "Health", "Vehicle", "Work", "Business", "Parking/tolls/transport"];
     const LIFESTYLE = ["Eating out", "Coffee", "Alcohol", "Shopping", "Entertainment", "Holidays", "Gifts/donations", "Beauty/hair/laser"];
     const PIE_COLORS = ["#7cc58c","#6aa9d6","#ed7665","#9d8cd8","#e0b44f","#5fbf94","#f08a4f","#8fa2f0","#b8845c","#999089"];
 
@@ -1113,6 +1113,8 @@ document.querySelectorAll('.shell-tab').forEach(function(tab){
           if (saved) {
             // Merge: localStorage wins for existing months, but always include any NEW months from INITIAL_DATA
             const parsed = JSON.parse(saved);
+            // Drop a Dec 2026 copy cached before the Business category existed, so the corrected split shows
+            if (parsed["Dec 2026"] && parsed["Dec 2026"].Business === undefined) delete parsed["Dec 2026"];
             const merged = { ...INITIAL_DATA, ...parsed };
             // Ensure any new months added to INITIAL_DATA show up even if localStorage existed
             Object.keys(INITIAL_DATA).forEach(m => {
