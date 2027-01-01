@@ -875,6 +875,14 @@ document.querySelectorAll('.shell-tab').forEach(function(tab){
         "Eating out": 793, Coffee: 29, Alcohol: 28, Shopping: 1804, Entertainment: 43,
         Holidays: 480, "Gifts/donations": 60, "Beauty/hair/laser": 597, Investing: 1500,
         Notes: "First full month back home after the honeymoon. Excluded: $7,500 to xx9702 on 4 Nov = money lent to a parent (a receivable, not spending), and card repayments to xx2268 ($2,000 + $4,065.79) as internal. Eating out includes $426 dinner transfer (D Wanigasekara). Shopping $1,804 = Amazon $567, Pillow Talk $411, Dfyne $248 + Fitjeans $178, Myer $180, White Fox $85, ECLO dry cleaning $78, Tefal $58. Health = Fairfield Dental $301 + Priceline $20. Vehicle = QLD TMR $212 (assumed rego). Holidays = Airbnb $480. Beauty = Laser Clinics $552 + barber $45. Utilities = Pearl Energy $180 + Belong $91 + Starcorp $95 + DEFT water $105. Insurance $375 = Medibank $213 + Budget Direct $117 + Allianz $46. Gym = Fitness Passport now $71.20/fortnight (was $62.20). Salary includes $1,916 SmartSalary + 623310*RP packaging credits (x2). Other income = $30 from Thoshan; $30 'Food' transfer from Kalana treated as internal. 4x rent weeks. Investing = Pearler $1,500 ($600 + $900); no BTC DCA this month."
+      },
+      "Dec 2026": {
+        Salary: 24344, "IP1 (net)": 2560, "Other income": 150,
+        "Mortgage repayments": 4540, Rent: 6211, Insurance: 382, Utilities: 283, Subscriptions: 80, "Gym/fitness": 354,
+        Groceries: 1273, Fuel: 359, Health: 155, Vehicle: 310, Work: 628, "Parking/tolls/transport": 101,
+        "Eating out": 714, Coffee: 95, Alcohol: 52, Shopping: 1046, Entertainment: 13,
+        Holidays: 2410, "Gifts/donations": 0, "Beauty/hair/laser": 198, Investing: 1500,
+        Notes: "3-PAY MONTH (both jobs landed 3x, as in July) + HOUSE MOVE. Salary includes $2,874 SmartSalary + 623310*RP packaging credits (x3). Rent $6,211 = old place $2,880 (4x $720) + $206 final 2 days, new place $1,400 (2 weeks), and $1,725 of one-off moving costs: Best Bond Cleaning $795, Supercheapinterstate $150, $780 PayID transfer on 25 Dec (assumed removalist). Excluded: $2,800 RTA bond (refundable deposit, not spending) and card repayments (internal). Holidays $2,410 = Cairns trip: Crystalbrook Riley $1,239, East Coast Car Rentals $380, Mission Beach activity $358, Jetstar $233, Virgin $200. Work = ANZCA $440 + Apple $149 and Google Play $39 (assumed app developer fees). Groceries includes Costco $532. Shopping = IKEA $517, Amazon $183, Kmart $116, Bujairami $100, Officeworks $74, Pillow Talk $57. Vehicle = Brisbane Auto Assi $310. Gym = Fitness Passport $142 + AF Paddington 2x $106 (assumed Anytime Fitness). Fuel now includes Pearl Energy $278 (a petrol station; earlier months had it in Utilities). Insurance = Medibank $213 + Budget Direct $124 (was $117) + Allianz $46. Other income = $150 vacuum sale. Investing = Pearler $1,500 ($600 + $900); no BTC DCA."
       }
     };
 
@@ -1515,19 +1523,19 @@ document.querySelectorAll('.shell-tab').forEach(function(tab){
 // =====================================================================
 // DATA
 // =====================================================================
-const months = ['Jun-25','Jul-25','Aug-25','Sep-25','Oct-25','Nov-25','Dec-25','Jan-26','Feb-26','Mar-26','Apr-26','May-26','Jun-26','Jul-26','Aug-26','Sep-26', 'Oct-26', 'Nov-26'];
-const monthLabels = ['Jun 25','Jul 25','Aug 25','Sep 25','Oct 25','Nov 25','Dec 25','Jan 26','Feb 26','Mar 26','Apr 26','May 26','Jun 26','Jul 26','Aug 26','Sep 26', 'Oct 26', 'Nov 26'];
+const months = ['Jun-25','Jul-25','Aug-25','Sep-25','Oct-25','Nov-25','Dec-25','Jan-26','Feb-26','Mar-26','Apr-26','May-26','Jun-26','Jul-26','Aug-26','Sep-26', 'Oct-26', 'Nov-26', 'Dec-26'];
+const monthLabels = ['Jun 25','Jul 25','Aug 25','Sep 25','Oct 25','Nov 25','Dec 25','Jan 26','Feb 26','Mar 26','Apr 26','May 26','Jun 26','Jul 26','Aug 26','Sep 26', 'Oct 26', 'Nov 26', 'Dec 26'];
 
-const income = [0, 2680, 2680, 2680, 2680, 2680, 2680, 2680, 2680, 2680, 3419.39, 2680, 3753.72, 2680, 3140.00, 2695.63, 3000.00, 3766.30];
+const income = [0, 2680, 2680, 2680, 2680, 2680, 2680, 2680, 2680, 2680, 3419.39, 2680, 3753.72, 2680, 3140.00, 2695.63, 3000.00, 3766.30, 2800.00];
 
 // Mortgage repayments by month (from IE sheet; Jun=pre-settlement inspection only; Mar+ estimated)
-const mortgages = [0, 4181.90, 4172.25, 4056.19, 3944.80, 4058.67, 3983.79, 4068.63, 4132.63, 3920.58, 4322.45, 4281.84, 4472.92, 4263.50, 4291.97, 4405.08, 4336.35, 4570.18];
+const mortgages = [0, 4181.90, 4172.25, 4056.19, 3944.80, 4058.67, 3983.79, 4068.63, 4132.63, 3920.58, 4322.45, 4281.84, 4472.92, 4263.50, 4291.97, 4405.08, 4336.35, 4570.18, 4539.75];
 
 // Fixed other expenses (PM + body corp + insurance + admin + council)
 // Mar-26 (index 9): body corp charged quarterly $802.20 (Q2 Mar-May 2026, per PM Statement #9) instead of monthly $310.46
 // Apr-26 (index 10): light month — PM Statement #10 shows only PM Fee $276.35 + Admin $8.80 (no council/body corp/pest); income +$3,419.39 incl. 5-week rent run + $69.39 water reimbursement
 // May-26 (index 11): PM Statement #11 — PM Fee $221.08 + Admin $8.80 + pest spray $123.00 + council rates/water $1,068.29
-const fixedOther = [550, 975.16, 938.16, 938.16, 938.16, 938.16, 938.16, 938.16, 938.16, 1429.90, 337.75, 1421.17, 2016.24, 339.88, 1431.15, 1027.62, 256.30, 2419.02];
+const fixedOther = [550, 975.16, 938.16, 938.16, 938.16, 938.16, 938.16, 938.16, 938.16, 1429.90, 337.75, 1421.17, 2016.24, 339.88, 1431.15, 1027.62, 256.30, 2419.02, 239.80];
 // Jul includes let fee $737 folded into IE total; Nov includes NBN $300
 // Jun-26 (index 12): PM Statement #12 — income $3,753.72 (arrears catchup + $73.72 water reimb); BC Q3 $1,318.87 (01/06-31/08/26) + Mgmt $303.57 + Lease Renewal $385.00 + Admin $8.80
 // Jul-26 (index 13): PM Statement #13 — light month, PM Fee $221.08 + Smoke Alarm Compliance (annual) $110.00 + Admin $8.80; rent increased $660→$700/wk from 4/07/26; tenants Olivia Sepecan & Paul Lorensini
@@ -1536,10 +1544,11 @@ const fixedOther = [550, 975.16, 938.16, 938.16, 938.16, 938.16, 938.16, 938.16,
 
 // Oct-26 (index 16): PM Statement #16 (1 Oct 2026) — income $3,000.00 (rent to 1/10: $900 + $700 + $700 + $600 + $100 catch-up lines); Mgmt Fee $247.50 + Admin $8.80 = $256.30; owner EFT $2,743.70 received 01/10. Loans: $3,089.35 (27/10) + $1,247.00 (26/10) = $4,336.35
 // Nov-26 (index 17): PM Statement #17 (2 Nov 2026) — income $3,766.30 (rent to 5/11: $1,400 + $1,400 + $900, plus $66.30 water consumption recovered); Body corp $945.30 (01/12/26–28/02/27) + Redlands council rates & water $1,159.67 + Mgmt Fee $305.25 + Admin $8.80 = $2,419.02; owner EFT $1,347.28 received 02/11. Loans: $3,323.18 (28/11) + $1,247.00 (26/11) = $4,570.18
+// Dec-26 (index 18): PM Statement #18 (1 Dec 2026) — income $2,800.00 (rent to 3/12: $500 + $1,000 + $400 + $900); Mgmt Fee $231.00 + Admin $8.80 = $239.80; owner EFT $2,560.20 received 01/12. Loans: $3,292.75 (29/12) + $1,247.00 (29/12) = $4,539.75
 
 // Actual total expenses from cashflow sheet
-const expensesActual = [550, 6157.06, 5110.41, 4994.35, 4882.96, 4996.83, 4921.95, 5006.79, 5070.79, 5350.48, 4660.20, 5703.01, 6489.16, 4603.38, 5723.12, 5432.70, 4592.65, 6989.20];
-const isProjected = [false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false, false, false];
+const expensesActual = [550, 6157.06, 5110.41, 4994.35, 4882.96, 4996.83, 4921.95, 5006.79, 5070.79, 5350.48, 4660.20, 5703.01, 6489.16, 4603.38, 5723.12, 5432.70, 4592.65, 6989.20, 4779.55];
+const isProjected = [false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false, false, false, false];
 
 // Build expenses array (actual where available, estimated otherwise)
 const expenses = expensesActual.map((v, i) => v !== null ? v : (mortgages[i] + fixedOther[i]));
@@ -1551,7 +1560,7 @@ let running = 0;
 netCashflow.forEach(v => { running += v; cumulative.push(Math.round(running)); });
 
 // Totals (actual only = months 0-13, i.e. Jun 25 – Jul 26)
-const actualMonths = 18;
+const actualMonths = 19;
 const totalIncomeActual = income.slice(0, actualMonths).reduce((a,b) => a+b, 0);
 const totalExpensesActual = expenses.slice(0, actualMonths).reduce((a,b) => a+b, 0);
 const totalNetActual = totalIncomeActual - totalExpensesActual;
@@ -1674,8 +1683,9 @@ document.addEventListener('change', function (e) {
 // LOAN TABLE
 // =====================================================================
 function buildLoanTable() {
-  const loanMonths = ['Jul-25','Aug-25','Sep-25','Oct-25','Nov-25','Dec-25','Jan-26','Feb-26','Mar-26','Apr-26','May-26','Jun-26','Jul-26'];
-  const loanVals = [4181.90, 4172.25, 4056.19, 3944.80, 4058.67, 3983.79, 4068.63, 4132.63, 3920.58, 4322.45, 4281.84, 4472.92, 4263.50];
+  // Derived from the main arrays (skip Jun-25, pre-settlement) so new months appear automatically
+  const loanMonths = months.slice(1);
+  const loanVals = mortgages.slice(1);
   const tbody = document.getElementById('loan-table-body');
   loanVals.forEach((v, i) => {
     const prev = i>0 ? loanVals[i-1] : null;
@@ -1868,9 +1878,9 @@ function buildExpenseDonut() {
 
 
 function buildStackedExpenseChart() {
-  const lMonths = monthLabels.slice(1, 13);
-  const mortData = mortgages.slice(1, 13);
-  const otherData = fixedOther.slice(1, 13);
+  const lMonths = monthLabels.slice(-12);
+  const mortData = mortgages.slice(-12);
+  const otherData = fixedOther.slice(-12);
   const ctx = document.getElementById('stackedExpenseChart');
   new Chart(ctx, {
     type: 'bar',
@@ -2391,6 +2401,53 @@ document.querySelectorAll('#panel-property [data-ip-tab]').forEach(function(el){
           institution: "CommBank",
           accountName: "Everyday Offset",
           asOf: "2026-12-02",
+        },
+      },
+      {
+        date: "Dec 2026", timestamp: "2026-12-31", notes: "Pearler: PMGOLD 63 -> 84 units (+21, ~$1,145 at current price) — first unit change since Sep; other holdings unchanged. ~$4,500 sent Oct-Dec, so ~$3,350 still isn't visible as holdings; check Pearler for uninvested cash. Crypto units unchanged, value down on price (BTC ~A$76.2k); no BTC DCA this month. 'Other' = FET $57.34 + ARKM $7.25 + TRUMP $4.28. Super $44,956.15 (+$1,715 vs Nov); now in Indexed High Growth (was Indexed Balanced). Offset $48,203.05 (50% = $24,101.53) after $2,800 bond and moving costs. Screenshots taken 1 Jan.",
+        pearler: {
+          total: 28553,
+          holdings: [
+            { ticker: "IVV",    name: "iShares S&P 500 ETF",   units: 167,       value: 12522   },
+            { ticker: "VAS",    name: "Vanguard Aus Shares",    units: 76,        value: 8476    },
+            { ticker: "PMGOLD", name: "Gold",                   units: 84,        value: 4582    },
+            { ticker: "FANG",   name: "Global X FANG+ ETF",     units: 74,        value: 2738    },
+            { ticker: "COIN",   name: "Coinbase Global",        units: 2,         value: 236     },
+          ],
+        },
+        swyftx: {
+          total: 2365.87,
+          crypto: [
+            { asset: "BTC",   units: 0.01918,    value: 1463.60 },
+            { asset: "SOL",   units: 4.351,      value: 404.06  },
+            { asset: "ETH",   units: 0.1734,     value: 429.34  },
+            { asset: "Other", units: 0,          value: 68.87   },
+          ],
+          fiat: 0,
+        },
+        trezor: {
+          total: 4910.34,
+          holdings: [{ asset: "BTC", units: 0.06444, value: 4910.34 }],
+        },
+        super: {
+          total: 44956.15,
+          provider: "Hostplus",
+          option: "Indexed High Growth",
+          growthDefensive: "100% growth / 0% defensive",
+          asOf: "2027-01-01",
+          exposure: [
+            { asset: "Australian shares", pct: 41, color: "#7cc58c" },
+            { asset: "International shares (developed)", pct: 53, color: "#6aa9d6" },
+            { asset: "International shares (emerging)", pct: 6, color: "#b78ae8" },
+          ],
+        },
+        offsetCash: {
+          fullBalance: 48203.05,
+          ownershipPct: 50,
+          total: 24101.53,
+          institution: "CommBank",
+          accountName: "Everyday Offset",
+          asOf: "2027-01-01",
         },
       },
     ];
