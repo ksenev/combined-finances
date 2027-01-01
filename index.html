@@ -2308,7 +2308,7 @@ document.querySelectorAll('#panel-property [data-ip-tab]').forEach(function(el){
         },
       },
       {
-        date: "Oct 2026", timestamp: "2026-10-31", notes: "Honeymoon month. Pearler transfers $1,500 ($600 on 7 Oct + $900 on 16 Oct) but unit counts are unchanged from Sep (IVV 167 / VAS 76 / PMGOLD 63 / FANG 74 / COIN 2) — the cash may be uninvested or orders pending, check Pearler. Swyftx/wallet BTC DCA $150 (units now read directly: 0.03927 BTC); $300 AUD payout received 5 Oct. 'Other' = FET + ARKM + TRUMP (FET -84%, ARKM -95%, TRUMP -98% vs cost). Trezor BTC unchanged at 0.04439431. Super $42,298.11 (+$629 vs Sep). Offset $52,022.25 (50% = $26,011.13) despite the Japan spend, helped by $6k tax return. Screenshots taken 1 Nov.",
+        date: "Oct 2026", timestamp: "2026-10-31", notes: "Honeymoon month. Household Pearler transfers $1,500 ($600 on 7 Oct + $900 on 16 Oct); this tab tracks Kalana's holdings only, unchanged from Sep (IVV 167 / VAS 76 / PMGOLD 63 / FANG 74 / COIN 2). Swyftx/wallet BTC DCA $150 (units now read directly: 0.03927 BTC); $300 AUD payout received 5 Oct. 'Other' = FET + ARKM + TRUMP (FET -84%, ARKM -95%, TRUMP -98% vs cost). Trezor BTC unchanged at 0.04439431. Super $42,298.11 (+$629 vs Sep). Offset $52,022.25 (50% = $26,011.13) despite the Japan spend, helped by $6k tax return. Screenshots taken 1 Nov.",
         pearler: {
           total: 26910,
           holdings: [
@@ -2357,7 +2357,7 @@ document.querySelectorAll('#panel-property [data-ip-tab]').forEach(function(el){
         },
       },
       {
-        date: "Nov 2026", timestamp: "2026-11-30", notes: "Pearler transferred another $1,500 ($600 on 7 Nov + $900 on 16 Nov) but unit counts are STILL unchanged since Sep (IVV 167 / VAS 76 / PMGOLD 63 / FANG 74 / COIN 2) — ~$3,000 sent since 1 Oct not showing as holdings; check Pearler for uninvested cash. ~0.020 BTC moved from Swyftx/wallet (0.03927 -> 0.01918) to Trezor (0.04439 -> 0.06444) — a transfer, not a sale; total BTC ~flat at 0.0836. No BTC DCA this month. 'Other' = FET $95.77 + ARKM $8.47 + TRUMP $5.91. Super $43,241.08 (+$943 vs Oct). Offset $50,979.36 (50% = $25,489.68), after $7,500 lent to a parent on 4 Nov. Screenshots taken 2 Dec.",
+        date: "Nov 2026", timestamp: "2026-11-30", notes: "Household Pearler transfers $1,500 ($600 on 7 Nov + $900 on 16 Nov); this tab tracks Kalana's holdings only, unchanged since Sep (IVV 167 / VAS 76 / PMGOLD 63 / FANG 74 / COIN 2). ~0.020 BTC moved from Swyftx/wallet (0.03927 -> 0.01918) to Trezor (0.04439 -> 0.06444) — a transfer, not a sale; total BTC ~flat at 0.0836. No BTC DCA this month. 'Other' = FET $95.77 + ARKM $8.47 + TRUMP $5.91. Super $43,241.08 (+$943 vs Oct). Offset $50,979.36 (50% = $25,489.68), after $7,500 lent to a parent on 4 Nov. Screenshots taken 2 Dec.",
         pearler: {
           total: 27052,
           holdings: [
@@ -2406,7 +2406,7 @@ document.querySelectorAll('#panel-property [data-ip-tab]').forEach(function(el){
         },
       },
       {
-        date: "Dec 2026", timestamp: "2026-12-31", notes: "Pearler: PMGOLD 63 -> 84 units (+21, ~$1,145 at current price) — first unit change since Sep; other holdings unchanged. ~$4,500 sent Oct-Dec, so ~$3,350 still isn't visible as holdings; check Pearler for uninvested cash. Crypto units unchanged, value down on price (BTC ~A$76.2k); no BTC DCA this month. 'Other' = FET $57.34 + ARKM $7.25 + TRUMP $4.28. Super $44,956.15 (+$1,715 vs Nov); now in Indexed High Growth (was Indexed Balanced). Offset $48,203.05 (50% = $24,101.53) after $2,800 bond and moving costs. Screenshots taken 1 Jan.",
+        date: "Dec 2026", timestamp: "2026-12-31", notes: "Pearler: PMGOLD 63 -> 84 units (+21, ~$1,145 at current price) — first unit change since Sep; other holdings unchanged. Household transfers were $1,500; this tab tracks Kalana's holdings only. Crypto units unchanged, value down on price (BTC ~A$76.2k); no BTC DCA this month. 'Other' = FET $57.34 + ARKM $7.25 + TRUMP $4.28. Super $44,956.15 (+$1,715 vs Nov); now in Indexed High Growth (was Indexed Balanced). Offset $48,203.05 (50% = $24,101.53) after $2,800 bond and moving costs. Screenshots taken 1 Jan.",
         pearler: {
           total: 28553,
           holdings: [
@@ -2697,11 +2697,11 @@ document.querySelectorAll('#panel-property [data-ip-tab]').forEach(function(el){
     }
 
     // --- 15-year growth projection (illustrative, not financial advice) ---
-    // Contribution figures calibrated from Kal's actual data: $900/mo ETF, $300/mo
+    // Contribution figures calibrated from Kal's actual data: $600/mo ETF (his share only; the $900 transfer is not in this portfolio), $300/mo
     // crypto, and a staged super contribution derived by back-solving the real
     // $0 -> $37,275.95 growth over 2.5 years at a 6.5% return, then stepped up to
     // reflect expected resident -> registrar -> consultant career progression.
-    const PROJECTION_CONTRIB = { etf: 900, crypto: 300 };
+    const PROJECTION_CONTRIB = { etf: 600, crypto: 300 };
     const PROJECTION_SCENARIOS = [
       { key: "conservative", label: "Conservative", rEtf: 0.055, rCrypto: 0.0,  rSuper: 0.05,  superStages: [[1141, 2], [1312.15, 5], [2099.44, 8]] },
       { key: "base",         label: "Base Case",     rEtf: 0.075, rCrypto: 0.06, rSuper: 0.065, superStages: [[1141, 2], [1430,    5], [2850,    8]] },
@@ -2794,7 +2794,7 @@ document.querySelectorAll('#panel-property [data-ip-tab]').forEach(function(el){
             </div>
           </div>
           <div style={{ fontSize: 10, color: COLORS.textMuted, marginBottom: 16, maxWidth: 720 }}>
-            Illustrative compounding estimate from the latest period ({latest.date}) — assumes $900/mo into ETFs, $300/mo into crypto, and super contributions stepping up from resident to registrar to consultant. Not financial advice.
+            Illustrative compounding estimate from the latest period ({latest.date}) — assumes $600/mo into ETFs, $300/mo into crypto, and super contributions stepping up from resident to registrar to consultant. Not financial advice.
           </div>
           <div style={{ overflowX: "auto", marginBottom: 22 }}>
             <svg width={pW} height={pH} viewBox={`0 0 ${pW} ${pH}`} style={{ display: "block", minWidth: pW }}>
